@@ -65,7 +65,7 @@
 ## Contribution Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shenyankm/shenyankm/fcd31e0d49c42268b534130a3b8dc7a1db689fb5/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shenyankm/shenyankm/fcd31e0d49c42268b534130a3b8dc7a1db689fb5/github-snake.svg" />
-  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/shenyankm/shenyankm/fcd31e0d49c42268b534130a3b8dc7a1db689fb5/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shenyankm/shenyankm/75f61c0d65f0e85f2a2ef53fe2ef8c92edab9f53/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shenyankm/shenyankm/75f61c0d65f0e85f2a2ef53fe2ef8c92edab9f53/github-snake.svg" />
+  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/shenyankm/shenyankm/75f61c0d65f0e85f2a2ef53fe2ef8c92edab9f53/github-snake.svg" />
 </picture>
