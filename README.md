@@ -26,7 +26,7 @@
 | Project | Merged |
 |---------|:------: |
 | [Qwen&nbsp;Code](https://github.com/QwenLM/qwen-code)<br>(31.5k&nbsp;🌟) | **[18](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Ashenyankm)** |
-| [oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex)<br>(34.0k&nbsp;🌟) | **[21](https://github.com/Yeachan-Heo/oh-my-codex/pulls?q=is%3Apr+is%3Amerged+author%3Ashenyankm)** |
+| [oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex)<br>(34.0k&nbsp;🌟) | **[26](https://github.com/Yeachan-Heo/oh-my-codex/pulls?q=is%3Apr+is%3Amerged+author%3Ashenyankm)** |
 
 ## Tech Stack
 
