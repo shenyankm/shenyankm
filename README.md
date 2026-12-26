@@ -32,7 +32,11 @@
 
 **AI & Agents**
 
-[![MCP](https://img.shields.io/badge/MCP-18181B?style=flat)](https://github.com/modelcontextprotocol/modelcontextprotocol)
+*LLMs* &nbsp; [![OpenAI](https://img.shields.io/badge/OpenAI-087F69?style=flat)](https://github.com/openai)
+[![DeepSeek](https://img.shields.io/badge/DeepSeek-4059E6?style=flat)](https://github.com/deepseek-ai)
+[![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat)](https://github.com/QwenLM)
+
+*Protocols & Tools* &nbsp; [![MCP](https://img.shields.io/badge/MCP-18181B?style=flat)](https://github.com/modelcontextprotocol/modelcontextprotocol)
 [![A2A](https://img.shields.io/badge/A2A-2563EB?style=flat)](https://github.com/a2aproject/A2A)
 [![AG-UI](https://img.shields.io/badge/AG--UI-7C3AED?style=flat)](https://github.com/ag-ui-protocol/ag-ui)
 [![Qwen Code](https://img.shields.io/badge/Qwen%20Code-615CED?style=flat)](https://github.com/QwenLM/qwen-code)
