@@ -16,10 +16,6 @@
   <a href="https://github.com/shenyankm/PractiQ"><strong>PractiQ</strong></a> · AI-powered question banks and offline practice.
 </p>
 
-<p>
-  <a href="https://github.com/shenyankm/gitbeacon"><strong>gitbeacon</strong></a> · MCP server for source-aware Git coordination and conflict alerts for AI agents.
-</p>
-
 ## Open Source Contributions
 
 | Project | Merged |
