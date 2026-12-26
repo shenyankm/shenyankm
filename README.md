@@ -27,6 +27,11 @@
 | [Qwen&nbsp;Code](https://github.com/QwenLM/qwen-code)<br>(31.6k&nbsp;🌟) | **[18](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Ashenyankm)** |
 | [oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex)<br>(34.0k&nbsp;🌟) | **[29](https://github.com/Yeachan-Heo/oh-my-codex/pulls?q=is%3Apr+is%3Amerged+author%3Ashenyankm)** |
 
+## Recognition & Sponsorships
+
+- Selected for the first cohort of OpenAI’s [**Codex for Open Source**](https://developers.openai.com/community/codex-for-oss) program.
+- Received a developer sponsorship from [**Qoder**](https://qoder.com/).
+
 ## Tech Stack
 
 **Frontend**
