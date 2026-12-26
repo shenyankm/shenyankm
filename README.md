@@ -29,8 +29,8 @@
 
 ## Recognition & Sponsorships
 
-- Selected for the first cohort of OpenAI’s [**Codex for Open Source**](https://developers.openai.com/community/codex-for-oss) program.
-- Received a developer sponsorship from [**Qoder**](https://qoder.com/).
+[![OpenAI Codex for Open Source — First Cohort](https://img.shields.io/badge/OpenAI%20Codex%20for%20Open%20Source-First%20Cohort-087F69?style=flat)](https://developers.openai.com/community/codex-for-oss)
+[![Qoder — Developer Sponsorship](https://img.shields.io/badge/Qoder-Developer%20Sponsorship-5B4BC4?style=flat)](https://qoder.com/)
 
 ## Tech Stack
 
