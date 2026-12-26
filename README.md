@@ -32,6 +32,9 @@
 
 **AI & Agents**
 
+[![MCP](https://img.shields.io/badge/MCP-18181B?style=flat)](https://github.com/modelcontextprotocol/modelcontextprotocol)
+[![A2A](https://img.shields.io/badge/A2A-2563EB?style=flat)](https://github.com/a2aproject/A2A)
+[![AG-UI](https://img.shields.io/badge/AG--UI-7C3AED?style=flat)](https://github.com/ag-ui-protocol/ag-ui)
 [![Qwen Code](https://img.shields.io/badge/Qwen%20Code-615CED?style=flat)](https://github.com/QwenLM/qwen-code)
 [![oh-my-codex](https://img.shields.io/badge/oh--my--codex-24292F?style=flat)](https://github.com/Yeachan-Heo/oh-my-codex)
 
