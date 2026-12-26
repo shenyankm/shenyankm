@@ -30,6 +30,11 @@
 
 ## Tech Stack
 
+**AI & Agents**
+
+[![Qwen Code](https://img.shields.io/badge/Qwen%20Code-615CED?style=flat)](https://github.com/QwenLM/qwen-code)
+[![oh-my-codex](https://img.shields.io/badge/oh--my--codex-24292F?style=flat)](https://github.com/Yeachan-Heo/oh-my-codex)
+
 **Frontend**
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
